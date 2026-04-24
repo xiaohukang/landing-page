@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="EduSoho 智能化企业学习平台落地页" />
+    <title>EduSoho 智能化企业学习平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-ai" viewBox="0 0 24 24">
+        <path d="M12 3l1.4 4.4L18 9l-4.6 1.6L12 15l-1.4-4.4L6 9l4.6-1.6L12 3z" />
+        <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14z" />
+        <path d="M5 14l.7 1.8L8 16.5l-2.3.7L5 19l-.7-1.8-2.3-.7 2.3-.7L5 14z" />
+      </symbol>
+      <symbol id="icon-course" viewBox="0 0 24 24">
+        <path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" />
+        <path d="M8 7h6M8 11h7M8 15h5" />
+      </symbol>
+      <symbol id="icon-game" viewBox="0 0 24 24">
+        <path d="M7 10h10a5 5 0 0 1 4.7 6.7l-.4 1.1a2.3 2.3 0 0 1-4 1l-1.8-2.2h-7L6.7 19a2.3 2.3 0 0 1-4-1l-.4-1.2A5 5 0 0 1 7 10z" />
+        <path d="M8 13v4M6 15h4M16.5 14.5h.1M19 16.5h.1" />
+      </symbol>
+      <symbol id="icon-coach" viewBox="0 0 24 24">
+        <path d="M12 5a7 7 0 0 1 7 7v2a3 3 0 0 1-3 3h-1v-6h4" />
+        <path d="M12 5a7 7 0 0 0-7 7v2a3 3 0 0 0 3 3h1v-6H5" />
+        <path d="M9 19h3a4 4 0 0 0 4-4" />
+      </symbol>
+      <symbol id="icon-exam" viewBox="0 0 24 24">
+        <path d="M6 3h9l3 3v15H6V3z" />
+        <path d="M14 3v4h4M9 11h6M9 15h6M9 19h3" />
+      </symbol>
+      <symbol id="icon-data" viewBox="0 0 24 24">
+        <path d="M4 19V5" />
+        <path d="M4 19h16" />
+        <path d="M8 16v-5M12 16V8M16 16v-8" />
+      </symbol>
+      <symbol id="icon-org" viewBox="0 0 24 24">
+        <path d="M12 4h4v4h-4V4zM4 16h4v4H4v-4zM16 16h4v4h-4v-4z" />
+        <path d="M14 8v4H6v4M14 12h4v4" />
+      </symbol>
+      <symbol id="icon-mobile" viewBox="0 0 24 24">
+        <path d="M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" />
+        <path d="M10 18h4" />
+      </symbol>
+      <symbol id="icon-api" viewBox="0 0 24 24">
+        <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 4l-4 16" />
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 3l8 3v6c0 5-3.3 8-8 9-4.7-1-8-4-8-9V6l8-3z" />
+        <path d="M9 12l2 2 4-5" />
+      </symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24">
+        <path d="M7 10V8a5 5 0 0 1 10 0v2" />
+        <path d="M6 10h12v10H6V10z" />
+        <path d="M12 14v3" />
+      </symbol>
+      <symbol id="icon-cloud" viewBox="0 0 24 24">
+        <path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6.1 8.5 4.8 4.8 0 0 0 7 18z" />
+      </symbol>
+      <symbol id="icon-chip" viewBox="0 0 24 24">
+        <path d="M8 8h8v8H8V8z" />
+        <path d="M4 9h3M4 15h3M17 9h3M17 15h3M9 4v3M15 4v3M9 17v3M15 17v3" />
+      </symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24">
+        <path d="M12 4l9 16H3L12 4z" />
+        <path d="M12 9v5M12 17h.1" />
+      </symbol>
+      <symbol id="icon-knowledge" viewBox="0 0 24 24">
+        <path d="M12 4a7 7 0 0 0-4 12.7V20h8v-3.3A7 7 0 0 0 12 4z" />
+        <path d="M9 20h6M10 12h4M12 9v6" />
+      </symbol>
+    </svg>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="EduSoho 首页">
+        <span class="brand-mark" aria-hidden="true">ES</span>
+        <span>EduSoho</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="主导航" data-nav>
+        <a href="#pain">培训难题</a>
+        <a href="#pillars">三大引擎</a>
+        <a href="#solutions">场景方案</a>
+        <a href="#capabilities">产品能力</a>
+        <a href="#proof">数据证言</a>
+        <a href="#security">安全部署</a>
+        <a class="nav-cta" href="#final-cta">免费试用</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-block section-deep" aria-labelledby="hero-title">
+        <div class="hero-grid layout-container">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              AI 驱动 · 游戏化学习 · 效果可量化
+            </div>
+            <h1 id="hero-title">让每一次培训，都能变成业绩</h1>
+            <p class="hero-lead">
+              EduSoho 智能化企业学习平台，以 AI + 游戏化双引擎驱动「教-学-练-考-用-评」全闭环，让培训效果可量化、可落地、可复制。
+            </p>
+            <div class="hero-actions" aria-label="页面主操作">
+              <a class="btn btn-primary btn-ai" href="#final-cta">免费试用</a>
+              <a class="btn btn-secondary" href="#solutions">预约专家演示</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal delay-1" aria-label="AI 陪练和游戏化学习界面预览" data-parallax-card>
+            <div class="visual-orbit orbit-one" aria-hidden="true"></div>
+            <div class="visual-orbit orbit-two" aria-hidden="true"></div>
+            <figure class="scene-photo hero-showcase">
+              <img src="assets/hero-ai-dashboard.png" alt="学习数据看板场景" />
+              <figcaption>AI 陪练 / 游戏化学习 / 效果数据看板</figcaption>
+            </figure>
+            <div class="showcase-metrics" aria-label="Hero 关键能力">
+              <span>教-学-练-考-用-评</span>
+              <span>AI 陪练</span>
+              <span>游戏化学习</span>
+              <span>效果可量化</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip section-compact" aria-labelledby="trust-title">
+        <div class="layout-container reveal">
+          <h2 id="trust-title" class="sr-only">客户信任</h2>
+          <div class="logo-cloud" aria-label="客户 Logo 展示">
+            <span>阿里巴巴</span>
+            <span>腾讯</span>
+            <span>字节跳动</span>
+            <span>小米</span>
+            <span>中国电信</span>
+            <span>中国石化</span>
+            <span>中国航天</span>
+            <span>奇瑞汽车</span>
+            <span>中国农业发展银行</span>
+            <span>白云机场</span>
+          </div>
+          <p class="trust-note">13 万+ 企业的共同选择，覆盖科技、通信、制造、能源、金融等 20+ 行业</p>
+        </div>
+      </section>
+
+      <section id="pain" class="pain-section section-block" aria-labelledby="pain-title">
+        <div class="layout-container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">学了不会用</span>
+            <h2 id="pain-title">这些培训难题，是不是也困扰着你？</h2>
+          </div>
+          <div class="scene-strip reveal" aria-label="企业培训真实场景">
+            <figure class="scene-photo scene-photo-wide">
+              <img src="assets/training-pain-points.png" alt="员工把培训当任务应付的培训场景" />
+              <figcaption>员工把培训当任务应付</figcaption>
+            </figure>
+            <figure class="scene-photo">
+              <img src="assets/hero-ai-dashboard.png" alt="培训效果数据看板场景" />
+              <figcaption>培训效果数据说话</figcaption>
+            </figure>
+            <figure class="scene-photo">
+              <img src="assets/security-deployment.png" alt="内部课程与数据安全场景" />
+              <figcaption>数据主权必须攥在自己手里</figcaption>
+            </figure>
+          </div>
+          <div class="pain-grid">
+            <article class="pain-card reveal" data-tilt>
+              <span class="card-index">01</span>
+              <span class="card-icon" aria-hidden="true"><svg class="icon"><use href="#icon-course"></use></svg></span>
+              <div class="pain-graphic" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>课做了一堆，没人爱看</h3>
+              <p>花几周制作的课程，完课率不到 30%。员工把培训当任务应付，学完就忘，什么也没留下。</p>
+            </article>
+            <article class="pain-card reveal delay-1" data-tilt>
+              <span class="card-index">02</span>
+              <span class="card-icon" aria-hidden="true"><svg class="icon"><use href="#icon-data"></use></svg></span>
+              <div class="pain-graphic zigzag" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>培训年年搞，业绩没变化</h3>
+              <p>满意度评分年年 90+，可销售还是不会谈单，新人还是上手慢。培训部成了「成本中心」。</p>
+            </article>
+            <article class="pain-card reveal delay-2" data-tilt>
+              <span class="card-index">03</span>
+              <span class="card-icon" aria-hidden="true"><svg class="icon"><use href="#icon-knowledge"></use></svg></span>
+              <div class="pain-graphic nodes" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>经验全在老员工脑子里</h3>
+              <p>销冠离职，带走的不只是客户，还有十年积累的方法论。组织能力无法沉淀、无法复制。</p>
+            </article>
+            <article class="pain-card reveal delay-3" data-tilt>
+              <span class="card-index">04</span>
+              <span class="card-icon" aria-hidden="true"><svg class="icon"><use href="#icon-shield"></use></svg></span>
+              <div class="pain-graphic lock" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>数据安全，不敢放在外面</h3>
+              <p>SaaS 平台满足不了等保和信创要求，内部课程涉及商业机密，数据主权必须攥在自己手里。</p>
+            </article>
+          </div>
+          <blockquote class="bridge-quote reveal">
+            <p>问题的根源不是「培训不够多」，而是「学了不会用」。</p>
+            <p>EduSoho 用 AI + 游戏化，打通从学习到绩效的最后一公里。</p>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="pillars" class="pillars-section section-block section-deep" aria-labelledby="pillars-title">
+        <div class="layout-container">
+          <div class="section-heading section-heading-invert reveal">
+            <span class="section-kicker">AI 驱动 · 游戏化学习 · 效果可量化</span>
+            <h2 id="pillars-title">三大引擎，驱动学习转化为绩效</h2>
+            <p>从知识生产到效果落地，每个环节都有 AI 加持</p>
+          </div>
+
+          <div class="pillar-stack">
+            <article class="pillar-card pillar-ai reveal" data-tilt>
+              <div class="pillar-copy">
+                <span class="pillar-label">支柱 1：AI 能力中台</span>
+                <h3>AI 重塑企业学习全流程</h3>
+                <p>让机器做重活，让人专注于成长</p>
+                <a href="#capabilities">了解 AI 能力 →</a>
+              </div>
+              <div class="pillar-features feature-matrix">
+                <figure class="scene-photo pillar-photo">
+                  <img src="assets/ai-course-analytics.png" alt="AI 极速制课和学习数据看板场景" />
+                  <figcaption>AI 极速制课 · 学习数据看板</figcaption>
+                </figure>
+                <div>
+                  <strong><svg class="icon" aria-hidden="true"><use href="#icon-ai"></use></svg>AI 知识萃取</strong>
+                  <p>对话式挖掘专家经验，自动生成 SOP、案例文档。过去需要 3 个月整理的方法论，现在 3 天完成。</p>
+                </div>
+                <div>
+                  <strong><svg class="icon" aria-hidden="true"><use href="#icon-course"></use></svg>AI 极速制课</strong>
+                  <p>上传一份文档，AI 自动拆解为结构化课件。培训项目搭建周期从「周」缩短至「小时」。</p>
+                </div>
+                <div>
+                  <strong><svg class="icon" aria-hidden="true"><use href="#icon-coach"></use></svg>AI 陪练</strong>
+                  <p>7×24 小时模拟真实业务场景。销售话术对练、客户异议处理、谈判博弈——随时练，不怕错。</p>
+                </div>
+                <div>
+                  <strong><svg class="icon" aria-hidden="true"><use href="#icon-game"></use></svg>AI 伴学督学</strong>
+                  <p>智能学习提醒 + 个性化推荐 + 24h AI 助教答疑。每个学员都有一个永不下线的学习搭档。</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pillar-card pillar-loop reveal" data-tilt>
+              <div class="pillar-copy">
+                <span class="pillar-label">支柱 2：学习引擎</span>
+                <h3>学了就要会用，用了就要见效</h3>
+                <p>「学-练-考-用-评」五步闭环，打通从知识到绩效的完整链路</p>
+                <a href="#solutions">了解学习引擎 →</a>
+              </div>
+              <div class="loop-steps" aria-label="学练考用评五步闭环">
+                <figure class="scene-photo pillar-photo">
+                  <img src="assets/gamified-learning-ojt.png" alt="游戏化学习和在岗带教场景" />
+                  <figcaption>游戏化学习 · 在岗带教</figcaption>
+                </figure>
+                <div><span>学</span><strong><svg class="icon" aria-hidden="true"><use href="#icon-game"></use></svg>激活学习意愿</strong><p>游戏化设计（积分 · 勋章 · 排行榜 · 闯关）让学习不再是任务。短视频 + AI 互动练习替代枯燥长课，完课率从 30% 提升到 85%+。</p></div>
+                <div><span>练</span><strong><svg class="icon" aria-hidden="true"><use href="#icon-coach"></use></svg>在安全环境里犯错</strong><p>AI 陪练模拟真实业务场景，即时反馈评分。练到上手，上手即熟手——不用拿真客户练手。</p></div>
+                <div><span>考</span><strong><svg class="icon" aria-hidden="true"><use href="#icon-exam"></use></svg>真考核，不走过场</strong><p>AI 自动组卷 + 智能阅卷 + 人脸识别防作弊。考的是能力，不是记忆力。</p></div>
+                <div><span>用</span><strong><svg class="icon" aria-hidden="true"><use href="#icon-course"></use></svg>确保知识落地</strong><p>531 行动计划（5 个收获、3 个行动、1 个改变）+ OJT 在岗带教。学完不是终点，用上了才算数。</p></div>
+                <div><span>评</span><strong><svg class="icon" aria-hidden="true"><use href="#icon-data"></use></svg>效果数据说话</strong><p>柯氏四级评估模型 + 学习数据看板。培训花了多少钱、带来了多少产出，一目了然。</p></div>
+              </div>
+            </article>
+
+            <article class="pillar-card pillar-security reveal" data-tilt>
+              <div class="pillar-copy">
+                <span class="pillar-label">支柱 3：安全与自主可控</span>
+                <h3>你的数据，只属于你</h3>
+                <p>银行级安全体系，国央企信赖之选</p>
+                <a href="#security">了解安全能力 →</a>
+              </div>
+              <div class="security-console" aria-label="安全能力界面预览">
+                <figure class="scene-photo pillar-photo">
+                  <img src="assets/security-deployment.png" alt="数据中心和服务器安全场景" />
+                  <figcaption>数据中心 · 数字堡垒</figcaption>
+                </figure>
+                <div class="shield-visual" aria-hidden="true"></div>
+                <div class="console-list">
+                  <p><strong><svg class="icon" aria-hidden="true"><use href="#icon-shield"></use></svg>行业最高安全标准</strong>业内唯一通过十大互联网巨头安全审查的企业学习平台。等保三级 · ISO27001 · ISO9001 三重认证。</p>
+                  <p><strong><svg class="icon" aria-hidden="true"><use href="#icon-lock"></use></svg>全方位数据加密</strong>源文件切片加密存储、视频灾备、动态水印溯源。核心课程资产，一帧都不会外泄。</p>
+                  <p><strong><svg class="icon" aria-hidden="true"><use href="#icon-cloud"></use></svg>灵活部署，完全自主</strong>SaaS / 混合云 / 全私有化，三种模式自由选择。源码级交付，企业拥有 100% 自主可控权。</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="solutions" class="solutions-section section-block" aria-labelledby="solutions-title">
+        <div class="layout-container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">全场景覆盖，从新人到生态</span>
+            <h2 id="solutions-title">全场景覆盖，从新人到生态</h2>
+            <p>无论哪种培训需求，EduSoho 都有经过验证的解决方案</p>
+          </div>
+
+          <div class="tabs-shell reveal">
+            <div class="tab-list" role="tablist" aria-label="场景解决方案">
+              <button class="tab-button active" id="tab-sales" role="tab" type="button" aria-selected="true" aria-controls="panel-sales" data-tab="sales">销售铁军打造</button>
+              <button class="tab-button" id="tab-onboarding" role="tab" type="button" aria-selected="false" aria-controls="panel-onboarding" data-tab="onboarding">新员工快速上岗</button>
+              <button class="tab-button" id="tab-compliance" role="tab" type="button" aria-selected="false" aria-controls="panel-compliance" data-tab="compliance">合规与安全培训</button>
+              <button class="tab-button" id="tab-ecosystem" role="tab" type="button" aria-selected="false" aria-controls="panel-ecosystem" data-tab="ecosystem">产业链生态赋能</button>
+              <button class="tab-button" id="tab-knowledge" role="tab" type="button" aria-selected="false" aria-controls="panel-knowledge" data-tab="knowledge">组织知识沉淀</button>
+            </div>
+
+            <div class="tab-panels">
+              <article class="tab-panel active" id="panel-sales" role="tabpanel" aria-labelledby="tab-sales" data-panel="sales">
+                <div class="scenario-copy">
+                  <span>Tab 1</span>
+                  <h3>AI 萃取销冠经验，批量复制签单能力</h3>
+                  <ul>
+                    <li><strong>AI 话术萃取：</strong>从实战录音中自动提取高转化话术，普通销售也能用销冠的方法谈单</li>
+                    <li><strong>AI 陪练实战：</strong>模拟难搞客户，即时打分反馈，缩短新人成才周期</li>
+                    <li><strong>531 行动计划：</strong>学完不是终点——5 个收获、3 个行动、1 个改变，确保知识落地</li>
+                  </ul>
+                  <p class="result-line">新人首单周期缩短 30 天+ ｜ 人均单效提升 20%-40%</p>
+                  <a href="#final-cta">查看销售培训方案 →</a>
+                </div>
+                <div class="scenario-visual sales-visual" aria-label="销售铁军打造数据界面">
+                  <img class="scenario-photo" src="assets/hero-ai-dashboard.png" alt="销售培训数据看板场景" />
+                  <span>AI 话术萃取</span>
+                  <div class="dialogue-card">客户异议处理</div>
+                  <div class="dialogue-card accent">即时打分反馈</div>
+                  <div class="radar" aria-hidden="true"></div>
+                </div>
+              </article>
+
+              <article class="tab-panel" id="panel-onboarding" role="tabpanel" aria-labelledby="tab-onboarding" data-panel="onboarding" hidden>
+                <div class="scenario-copy">
+                  <span>Tab 2</span>
+                  <h3>从入职到胜任，周期缩短一半</h3>
+                  <ul>
+                    <li><strong>闯关式入职路径：</strong>公司文化 → 产品知识 → 岗位技能，一步步通关，不遗漏关键内容</li>
+                    <li><strong>AI 助手 24h 答疑：</strong>新人的问题不用再等 HR 回复，AI 即时解答</li>
+                    <li><strong>混合式培训：</strong>线上自学 + 线下带教 + 在线考核，灵活组合</li>
+                  </ul>
+                  <p class="result-line">新人上岗周期缩短 50% ｜ HR 带教成本降低 60%</p>
+                  <a href="#final-cta">查看新人培训方案 →</a>
+                </div>
+                <div class="scenario-visual onboarding-visual" aria-label="新员工快速上岗闯关界面">
+                  <img class="scenario-photo" src="assets/gamified-learning-ojt.png" alt="新员工快速上岗培训场景" />
+                  <span>闯关式入职路径</span>
+                  <div class="quest-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                </div>
+              </article>
+
+              <article class="tab-panel" id="panel-compliance" role="tabpanel" aria-labelledby="tab-compliance" data-panel="compliance" hidden>
+                <div class="scenario-copy">
+                  <span>Tab 3</span>
+                  <h3>全过程管控，轻松通过审计</h3>
+                  <ul>
+                    <li><strong>视频 + 考试 + 证书：</strong>一套完整的合规培训链路，全程可追溯</li>
+                    <li><strong>人脸识别防作弊：</strong>确保本人学习、本人考试，满足监管要求</li>
+                    <li><strong>审计报告一键导出：</strong>学习记录、身份核验、考试日志，内外部审计随时可查</li>
+                  </ul>
+                  <p class="result-line">合规培训覆盖率 100% ｜ 审计准备时间缩短 80%</p>
+                  <a href="#final-cta">查看合规培训方案 →</a>
+                </div>
+                <div class="scenario-visual compliance-visual" aria-label="合规与安全培训审计界面">
+                  <img class="scenario-photo" src="assets/security-deployment.png" alt="合规与安全培训管控场景" />
+                  <span>全过程管控</span>
+                  <div class="audit-stack" aria-hidden="true"><i></i><i></i><i></i></div>
+                </div>
+              </article>
+
+              <article class="tab-panel" id="panel-ecosystem" role="tabpanel" aria-labelledby="tab-ecosystem" data-panel="ecosystem" hidden>
+                <div class="scenario-copy">
+                  <span>Tab 4</span>
+                  <h3>统一标准，提升供应链协同效率</h3>
+                  <ul>
+                    <li><strong>多租户独立门户：</strong>为经销商、供应商搭建专属品牌学习空间</li>
+                    <li><strong>分级管理体系：</strong>总部统一课程标准，区域灵活调整内容</li>
+                    <li><strong>学习数据互通：</strong>合作伙伴的学习情况实时可见，赋能有据可依</li>
+                  </ul>
+                  <p class="result-line">生态伙伴培训覆盖率提升 3 倍 ｜ 协同效率显著提高</p>
+                  <a href="#final-cta">查看生态赋能方案 →</a>
+                </div>
+                <div class="scenario-visual ecosystem-visual" aria-label="产业链生态赋能组织图谱">
+                  <img class="scenario-photo" src="assets/gamified-learning-ojt.png" alt="产业链生态伙伴学习场景" />
+                  <span>多租户独立门户</span>
+                  <div class="org-map" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+              </article>
+
+              <article class="tab-panel" id="panel-knowledge" role="tabpanel" aria-labelledby="tab-knowledge" data-panel="knowledge" hidden>
+                <div class="scenario-copy">
+                  <span>Tab 5</span>
+                  <h3>把专家脑子里的经验，变成组织的资产</h3>
+                  <ul>
+                    <li><strong>AI 对话式萃取：</strong>和专家聊天就能提炼方法论，自动生成结构化文档</li>
+                    <li><strong>智能知识库：</strong>企业所有知识集中管理，员工随时检索、随时调用</li>
+                    <li><strong>案例自动归档：</strong>实战案例自动分类入库，越用越聪明</li>
+                  </ul>
+                  <p class="result-line">知识萃取效率提升 10 倍 ｜ 核心经验流失率降至 0</p>
+                  <a href="#final-cta">查看知识管理方案 →</a>
+                </div>
+                <div class="scenario-visual knowledge-visual" aria-label="组织知识沉淀知识库界面">
+                  <img class="scenario-photo" src="assets/ai-course-analytics.png" alt="组织知识沉淀和智能知识库场景" />
+                  <span>智能知识库</span>
+                  <div class="knowledge-tree" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="capabilities" class="capabilities-section section-block" aria-labelledby="capabilities-title">
+        <div class="layout-container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">一个平台，覆盖企业培训全链路</span>
+            <h2 id="capabilities-title">一个平台，覆盖企业培训全链路</h2>
+            <p>从课程制作到效果评估，不再拼凑多个系统</p>
+          </div>
+          <div class="capability-grid">
+            <article class="capability-card reveal" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-course"></use></svg>制课</span><h3>AI 极速制课</h3><p>上传文档，分钟级生成课件，业务专家也能轻松产出内容</p></article>
+            <article class="capability-card reveal delay-1" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-game"></use></svg>学习</span><h3>游戏化学习体验</h3><p>积分闯关、排行榜、互动练习，让员工主动学、乐意学</p></article>
+            <article class="capability-card reveal delay-2" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-coach"></use></svg>陪练</span><h3>AI 实战演练</h3><p>数字人模拟真实场景，7×24 小时随时对练</p></article>
+            <article class="capability-card reveal delay-3" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-exam"></use></svg>考试</span><h3>智能考核</h3><p>自动组卷、智能阅卷、人脸防作弊，考核严谨高效</p></article>
+            <article class="capability-card reveal" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-data"></use></svg>数据</span><h3>学习数据看板</h3><p>进度、成绩、技能达标率，培训效果实时可见</p></article>
+            <article class="capability-card reveal delay-1" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-org"></use></svg>管理</span><h3>多层级组织管理</h3><p>集团-子公司-部门-岗位，权限灵活、内容分级</p></article>
+            <article class="capability-card reveal delay-2" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-mobile"></use></svg>移动</span><h3>全终端覆盖</h3><p>PC / App / 企业微信 / 钉钉 / 飞书，随时随地学习</p></article>
+            <article class="capability-card reveal delay-3" data-tilt><span><svg class="icon" aria-hidden="true"><use href="#icon-api"></use></svg>集成</span><h3>开放 API 接口</h3><p>无缝对接 HR 系统、OA、业务系统，数据互通</p></article>
+          </div>
+          <div class="center-link reveal"><a href="#final-cta">查看完整产品能力 →</a></div>
+        </div>
+      </section>
+
+      <section id="proof" class="proof-section section-block section-surface" aria-labelledby="proof-title">
+        <div class="layout-container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">效果可量化</span>
+            <h2 id="proof-title">看看他们用 EduSoho 实现了什么</h2>
+          </div>
+          <div class="metrics-grid" aria-label="数据卡片">
+            <article class="metric-card reveal" data-tilt>
+              <strong><span data-count="85" data-suffix="%+">0</span></strong>
+              <h3>课程完课率</h3>
+              <p>游戏化学习上线后，员工主动学习时长提升 2.4 倍</p>
+            </article>
+            <article class="metric-card reveal delay-1" data-tilt>
+              <strong><span data-count="10" data-suffix="x">0</span></strong>
+              <h3>课程制作效率</h3>
+              <p>AI 制课让培训团队从「生产线」回归「策略中心」</p>
+            </article>
+            <article class="metric-card reveal delay-2" data-tilt>
+              <strong><span data-count="99.99" data-decimals="2" data-suffix="%">0</span></strong>
+              <h3>系统年可用性</h3>
+              <p>13 年技术沉淀，支撑万人同时在线无压力</p>
+            </article>
+          </div>
+          <div class="testimonial-grid">
+            <blockquote class="testimonial-card reveal">
+              <p>"上线 EduSoho 半年，销售新人的首单周期从 90 天缩短到 52 天。AI 陪练是真正的游戏规则改变者——新人可以随时跟'难搞客户'过招，不用等老带新。"</p>
+              <footer>— XX总，某科技集团销售学院负责人</footer>
+            </blockquote>
+            <blockquote class="testimonial-card reveal delay-1">
+              <p>"以前做一门合规课程要两周，现在 AI 制课半天就能出初稿。我们团队终于有时间去思考'该教什么'，而不是一直在赶'怎么做课'。"</p>
+              <footer>— XX总，某制造企业大学校长</footer>
+            </blockquote>
+          </div>
+          <div class="center-link reveal"><a href="#final-cta">查看更多客户案例 →</a></div>
+        </div>
+      </section>
+
+      <section id="security" class="security-section section-block" aria-labelledby="security-title">
+        <div class="layout-container security-layout">
+          <div class="security-copy reveal">
+            <span class="section-kicker">企业级数据安全，自主可控</span>
+            <h2 id="security-title">企业级数据安全，自主可控</h2>
+            <p>唯一通过十大互联网巨头安全审查的企业学习平台</p>
+            <figure class="scene-photo security-photo">
+              <img src="assets/security-deployment.png" alt="企业级数据安全和数据中心场景" />
+              <figcaption>企业级数据安全 · 自主可控</figcaption>
+            </figure>
+            <div class="security-list">
+              <article><span aria-hidden="true"><svg class="icon"><use href="#icon-shield"></use></svg></span><h3>最高安全审查</h3><p>通过阿里、腾讯、字节等十大互联网巨头安全审查，安全能力经实战验证。</p></article>
+              <article><span aria-hidden="true"><svg class="icon"><use href="#icon-lock"></use></svg></span><h3>全方位加密防护</h3><p>源文件切片加密 · 视频灾备 · 动态水印溯源，核心知识资产零外泄。</p></article>
+              <article><span aria-hidden="true"><svg class="icon"><use href="#icon-cloud"></use></svg></span><h3>灵活部署模式</h3><p>SaaS · 混合云 · 全私有化，从轻量上云到源码交付，满足不同合规深度。</p></article>
+              <article><span aria-hidden="true"><svg class="icon"><use href="#icon-chip"></use></svg></span><h3>全栈信创适配</h3><p>从芯片到数据库全面国产化，满足央国企信创要求。</p></article>
+            </div>
+          </div>
+          <div class="ecosystem-card reveal delay-1" data-tilt>
+            <div class="ecosystem-header">
+              <span class="smart-tag">Real-time Update</span>
+              <h3>信创生态适配图谱</h3>
+            </div>
+            <dl>
+              <div><dt>芯片</dt><dd>鲲鹏 · 飞腾</dd></div>
+              <div><dt>操作系统</dt><dd>麒麟</dd></div>
+              <div><dt>数据库</dt><dd>达梦 · GaussDB · OceanBase</dd></div>
+              <div><dt>云平台</dt><dd>华为云 · 天翼云 · 中国电子云 · 阿里云</dd></div>
+            </dl>
+            <div class="cert-row" aria-label="认证徽章">
+              <span>等保三级</span>
+              <span>ISO27001</span>
+              <span>ISO9001</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="final-cta" class="final-cta section-block section-deep" aria-labelledby="final-title">
+        <div class="layout-container cta-layout reveal">
+          <div>
+            <span class="section-kicker">让它成为增长引擎</span>
+            <h2 id="final-title">别让培训只是完成率，让它成为增长引擎</h2>
+            <p>15 分钟专家演示，看看 AI 如何改变你的企业培训</p>
+          </div>
+          <div class="commitments" aria-label="价值承诺">
+            <p>免费试用，零风险启动</p>
+            <p>专属顾问一对一方案设计</p>
+            <p>最快 7 天完成部署上线</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-ai" href="#top">立即免费试用</a>
+            <a class="btn btn-secondary btn-light" href="tel:4008041114">致电咨询：400-804-1114</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="layout-container">
+        <span>EduSoho</span>
+        <span>AI 驱动 · 游戏化学习 · 效果可量化</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
